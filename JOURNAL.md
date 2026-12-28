@@ -18,6 +18,6 @@ Today after feeling the need of having a proper music player and finding the fab
 - The transition between tracks must not be long ( if it takes a separate decoder for the audio file I'm down, but i should not have breaks in my listening as it just a silent "ad" at that point, I'll do it if it increases the complexity of my beginner project too)
   The name "SoundPod" came from the archaic device called "iPods" which i first find out about from the book "Steve Jobs" by Walter Isaacson (honestly, great book on the founding of apple) and the basic combination of "Sound" as in the melody produced by a song, hence the "SoundPod".
   I will wrap it up here for this entry as setting up the Git repo and the project on hack club took a lot of time, while the brainstorming too as the part of "walk back to home" is a bit of an understatement as the flow was not decided and it was more of a quick taste of thought for the music player
-![Fabricate project page setup](image/fabricate-project-page-setup.png)
+![Fabricate project page setup](images/fabricate-project-page-setup.png)
 ![Github repository setup](images/github-repository-setup.png)
 **Total time spent: 1h**
